@@ -447,6 +447,32 @@ Antes de considerar terminada una funcionalidad:
 [ ] No se agregaron capas arquitectónicas no aprobadas.
 [ ] No se agregaron dependencias principales no aprobadas.
 ---
+# Git y colaboración
+
+## G-01 — Trabajo por ramas
+
+Cada funcionalidad deberá desarrollarse en una rama independiente.
+
+## G-02 — Pull Requests
+
+Los cambios deberán integrarse mediante Pull Request.
+
+## G-03 — Revisión arquitectónica
+
+El arquitecto deberá revisar los cambios antes de integrarlos.
+
+## G-04 — Cumplimiento de la arquitectura
+
+Un Pull Request que viole la dictadura podrá ser rechazado aunque la funcionalidad funcione correctamente.
+
+## G-05 — Commits
+
+Los commits deberán describir claramente el cambio realizado.
+
+## G-06 — No trabajar directamente sobre main
+
+Los integrantes no deberán implementar funcionalidades directamente sobre main.
+---
 19. Resumen
 Las reglas fundamentales son:
 Capas: `View → Pinia Store → Service → LocalStorage`.
