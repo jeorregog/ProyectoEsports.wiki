@@ -12,4 +12,4 @@ Breve explicación de qué es el dashboard y cuál es su propósito.
 ## Documentación
 - [Entregable]
 - [Guía de estilo de programación]
-- [Reglas de programación]
+- [[Reglas de programación]](https://github.com/jeorregog/ProyectoEsports/wiki/Reglas-de-programaci%C3%B3n)
