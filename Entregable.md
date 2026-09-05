@@ -14,4 +14,4 @@ Beneficio: La propuesta centraliza la información relevante del entorno competi
 
 
 ## 4. Diagrama de arquitectura
-[Diagrama de arquitectura]
+<img width="682" height="985" alt="diagramaArquitectura" src="https://github.com/user-attachments/assets/2f94d3e5-61d6-471a-b099-f2548e40388e" />
