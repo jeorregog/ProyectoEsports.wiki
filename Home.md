@@ -4,10 +4,10 @@
 Breve explicación de qué es el dashboard y cuál es su propósito.
 
 ## Integrantes
-- Integrante 1
-- Integrante 2
-- Integrante 3
-- Integrante 4
+- Juan Esteban Orrego
+- Helen Sanabria Guevara
+- Andres Toro Orrego
+- Jeronimo Rodriguez Restrepo
 
 ## Documentación
 - [Entregable]
