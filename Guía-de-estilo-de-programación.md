@@ -1,4 +1,3 @@
-# Guía de estilo de programación
 
 ## 1. Propósito
 
