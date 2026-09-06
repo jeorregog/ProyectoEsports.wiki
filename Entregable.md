@@ -1,5 +1,5 @@
 ## 1. Logo equipo
-<img width="1254" height="1254" alt="ChatGPT Image 5 sept 2026, 19_10_14" src="https://github.com/user-attachments/assets/fe1a6919-b189-4ffa-bffe-a0ebfe48b1f7" />
+<img width="125" height="125" alt="ChatGPT Image 5 sept 2026, 19_10_14" src="https://github.com/user-attachments/assets/fe1a6919-b189-4ffa-bffe-a0ebfe48b1f7" />
 
 ## 2. Modelo verbal definitivo
 Proyecto: ProyectoEsports es una aplicación web SPA orientada a la gestión y consulta de información de un entorno competitivo de deportes electrónicos. El sistema centraliza información de equipos, jugadores y partidas, permitiendo consultar estadísticas, rankings y resultados desde una única interfaz.
